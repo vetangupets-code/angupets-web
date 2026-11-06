@@ -1,0 +1,205 @@
+/* ANGUPETS — Fondos de página (opcional, independiente del resto del sitio)
+ * Activar: agregar UNA de estas clases a la etiqueta <html> de cada página:
+ *   <html lang="es-CO" class="fondo-huellas">   Opción A · Huellas y manchas de color
+ *   <html lang="es-CO" class="fondo-cielo">     Opción B · Cielo suave
+ *   <html lang="es-CO" class="fondo-moderno">   Opción C · Moderno con puntos y círculos
+ * y enlazar esta hoja en el <head>:  <link rel="stylesheet" href="fondo.css">
+ * Para quitarlo: borra la clase y el <link>; el sitio vuelve exactamente a como estaba.
+ * El fondo va DETRÁS del contenido, no tapa ni mueve nada (pointer-events:none).
+ */
+html[class*="fondo-"] body { position: relative; isolation: isolate; }
+html[class*="fondo-"] body::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-repeat: no-repeat;
+}
+
+/* ---------- A · Huellas y manchas de color ---------- */
+html.fondo-huellas body::before {
+  background-image:
+    radial-gradient(circle at 50% 0, rgba(244,182,62,.00) 0, transparent 0),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='%231E5EBE' fill-opacity='.12'%3E%3Cg transform='translate(34 40) rotate(-18)'%3E%3Cellipse cx='0' cy='6' rx='9' ry='7.5'/%3E%3Cellipse cx='-10' cy='-6' rx='3.6' ry='4.6'/%3E%3Cellipse cx='-3.5' cy='-12' rx='3.6' ry='4.6'/%3E%3Cellipse cx='4' cy='-12' rx='3.6' ry='4.6'/%3E%3Cellipse cx='10.5' cy='-5' rx='3.6' ry='4.6'/%3E%3C/g%3E%3Cg transform='translate(112 118) rotate(14) scale(.8)'%3E%3Cellipse cx='0' cy='6' rx='9' ry='7.5'/%3E%3Cellipse cx='-10' cy='-6' rx='3.6' ry='4.6'/%3E%3Cellipse cx='-3.5' cy='-12' rx='3.6' ry='4.6'/%3E%3Cellipse cx='4' cy='-12' rx='3.6' ry='4.6'/%3E%3Cellipse cx='10.5' cy='-5' rx='3.6' ry='4.6'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(680px 560px at 96% 420px, rgba(150,235,205,.95), transparent 72%),
+    radial-gradient(720px 600px at 0% 950px, rgba(255,205,100,.75), transparent 72%),
+    radial-gradient(760px 600px at 100% 1550px, rgba(89,149,255,.32), transparent 72%),
+    radial-gradient(720px 600px at 0% 2150px, rgba(150,235,205,.9), transparent 72%),
+    radial-gradient(620px 480px at 98% 2800px, rgba(255,205,100,.7), transparent 72%),
+    radial-gradient(560px 460px at 2% 3500px, rgba(89,149,255,.3), transparent 72%);
+  background-repeat: no-repeat, repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+}
+
+/* ---------- B · Cielo suave ---------- */
+html.fondo-cielo body::before {
+  background-image:
+    radial-gradient(900px 520px at 50% 220px, rgba(255,255,255,1), transparent 72%),
+    radial-gradient(420px 220px at 12% 190px, rgba(255,255,255,.9), transparent 70%),
+    radial-gradient(520px 260px at 88% 300px, rgba(255,255,255,.85), transparent 70%),
+    radial-gradient(640px 300px at 8% 1250px, rgba(255,255,255,.8), transparent 70%),
+    radial-gradient(620px 300px at 94% 2200px, rgba(255,255,255,.8), transparent 70%),
+    linear-gradient(180deg, #BFD9FF 0, #D6E7FF 600px, #EAF2FE 1200px, #FBF3DF 2000px, #FFE9BC 3000px, #FBF1D8 100%);
+}
+
+/* ---------- C · Moderno: puntos + círculos ---------- */
+html.fondo-moderno body::before {
+  background-image:
+    radial-gradient(circle at 50% 50%, transparent 0, transparent 0),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='2' cy='2' r='1.4' fill='%231E5EBE' fill-opacity='.28'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520' fill='none'%3E%3Ccircle cx='260' cy='260' r='250' stroke='%23F4B63E' stroke-opacity='.8' stroke-width='4'/%3E%3Ccircle cx='260' cy='260' r='190' stroke='%231E5EBE' stroke-opacity='.18' stroke-width='2'/%3E%3Ccircle cx='260' cy='260' r='130' fill='%23BDF2DC' fill-opacity='.85'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420' fill='none'%3E%3Ccircle cx='210' cy='210' r='200' stroke='%231E5EBE' stroke-opacity='.4' stroke-width='3'/%3E%3Ccircle cx='210' cy='210' r='140' fill='%23FFD27A' fill-opacity='.7'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520' fill='none'%3E%3Ccircle cx='260' cy='260' r='250' stroke='%23F4B63E' stroke-opacity='.8' stroke-width='4'/%3E%3Ccircle cx='260' cy='260' r='130' fill='%235995FF' fill-opacity='.25'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, #E3EEFF 0, #F3F8FF 700px, #FBF9F4 1300px, #FBF9F4 100%);
+  background-position: 0 0, 0 0, -190px 520px, calc(100% + 150px) 1250px, -200px 2250px, 0 0;
+  background-repeat: no-repeat, repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+  -webkit-mask-image: none;
+}
+html.fondo-moderno body::after {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 900px; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(251,249,244,0) 40%, #FBF9F4 100%);
+}
+
+@media (max-width: 760px) {
+  html.fondo-huellas body::before { background-size: auto, 120px 120px, 340px 300px, 340px 300px, 340px 300px, 340px 300px, 340px 300px, 340px 300px; }
+  html.fondo-moderno body::before { background-size: auto, auto, 320px 320px, 280px 280px, 320px 320px, auto; }
+}
+
+/* ======================================================================
+ * D · Por secciones (azul y amarillo SOLO en ciertas partes, con olas)
+ * Activar con la clase  fondo-secciones  en <html>  (o ?fondo=d para probar)
+ * Inicio:  hero = azul cielo · servicios = crema · nosotros = azul de marca (ya existe)
+ *          "Así cuidamos" = amarillo · sedes = azul claro · proceso = amarillo · contacto = azul de marca
+ * ====================================================================== */
+html.fondo-secciones { --fs-wave: 46px; --fs-yellow: #FFEFC2; --fs-yellow-2: #FFE29A; --fs-blue: #DCEAFF; --fs-blue-2: #C3DAFF; }
+html.fondo-secciones body { overflow-x: clip; }
+
+/* Bandas de color (solo las secciones elegidas) */
+html.fondo-secciones body > header.hero,
+html.fondo-secciones body > header.sede-hero { background: linear-gradient(180deg, var(--fs-blue-2) 0%, var(--fs-blue) 55%, var(--fs-blue) 100%); position: relative; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3),
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5) { background: linear-gradient(180deg, var(--fs-yellow) 0%, var(--fs-yellow-2) 100%); position: relative; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4) { background: linear-gradient(180deg, var(--fs-blue) 0%, var(--fs-blue-2) 100%); position: relative; }
+
+/* Olas arriba y abajo de cada banda (del mismo color que la banda) */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before, html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before,
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before,
+html.fondo-secciones body > header.hero::after, html.fondo-secciones body > header.sede-hero::after {
+  content: ''; position: absolute; left: 0; width: 100%; height: var(--fs-wave); pointer-events: none; z-index: -1;
+  background-size: 100% 100%; background-repeat: no-repeat;
+}
+/* ola superior: crema -> banda (la curva "muerde" hacia abajo) */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before, html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before,
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before { top: calc(var(--fs-wave) * -1 + 1px); }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V40C240 0 480 0 720 30S1200 70 1440 20V80z' fill='%23FFEFC2'/%3E%3C/svg%3E"); }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V30C300 70 600 70 840 30S1260 0 1440 40V80z' fill='%23FFEFC2'/%3E%3C/svg%3E"); }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V50C240 10 520 10 760 40S1200 70 1440 20V80z' fill='%23DCEAFF'/%3E%3C/svg%3E"); }
+/* ola inferior del hero: azul -> crema */
+html.fondo-secciones body > header.hero::after, html.fondo-secciones body > header.sede-hero::after {
+  bottom: -1px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V40C280 80 560 80 800 50S1240 0 1440 40V80z' fill='%23FBF9F4'/%3E%3C/svg%3E");
+}
+/* Las olas/decoración van detrás del contenido sin alterar su posición */
+html.fondo-secciones body > header.hero, html.fondo-secciones body > header.sede-hero,
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3), html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4), html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5),
+html.fondo-secciones body > section.sede-gallery-block { isolation: isolate; }
+
+/* Detalles decorativos suaves dentro de las bandas */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::after, html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: -1; opacity: .9;
+  background:
+    radial-gradient(circle at 94% 18%, rgba(255,255,255,.55) 0 70px, transparent 71px),
+    radial-gradient(circle at 5% 82%, rgba(244,182,62,.28) 0 110px, transparent 111px);
+}
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+  background:
+    radial-gradient(circle at 4% 14%, rgba(255,255,255,.6) 0 80px, transparent 81px),
+    radial-gradient(circle at 96% 86%, rgba(30,94,190,.10) 0 120px, transparent 121px);
+}
+@media (max-width: 760px) { html.fondo-secciones { --fs-wave: 28px; } }
+
+/* Páginas de sedes: hero azul · galería amarilla */
+html.fondo-secciones body > section.sede-gallery-block { background: linear-gradient(180deg, var(--fs-yellow), var(--fs-yellow-2)); position: relative; }
+html.fondo-secciones body > section.sede-gallery-block::before {
+  content: ''; position: absolute; left: 0; width: 100%; height: var(--fs-wave); top: calc(var(--fs-wave) * -1 + 1px); pointer-events: none; z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V40C240 0 480 0 720 30S1200 70 1440 20V80z' fill='%23FFEFC2'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+}
+
+/* Espacio extra para que las olas no tapen el contenido de las bandas */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3) { padding-bottom: calc(var(--fs-wave) + 40px) !important; padding-top: 80px !important; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5) { padding-top: 80px !important; padding-bottom: 90px !important; }
+html.fondo-secciones body > section.sede-gallery-block { padding-top: 80px !important; padding-bottom: 70px !important; }
+
+/* Sedes: las galerías alternan amarillo y azul claro (nunca dos del mismo color seguidas) */
+html.fondo-secciones body > section.sede-gallery-block + section.sede-gallery-block { background: linear-gradient(180deg, var(--fs-blue), var(--fs-blue-2)); }
+html.fondo-secciones body > section.sede-gallery-block + section.sede-gallery-block::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 80V50C240 10 520 10 760 40S1200 70 1440 20V80z' fill='%23DCEAFF'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+}
+
+/* ======================================================================
+ * D2 · Divisores ornamentales + difuminado (reemplaza las olas de arriba)
+ * Cada cambio de color tiene un divisor dorado/azul encima y un degradado
+ * por debajo, así el cambio de color no se nota como un corte.
+ * ====================================================================== */
+html.fondo-secciones { --fs-div-h: 150px; --fs-div-w: min(1000px, 92%); }
+/* Franja de transición (degradado + divisor) al inicio de cada banda */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before,
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before,
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before,
+html.fondo-secciones body > section.sede-gallery-block::before {
+  height: var(--fs-div-h); top: calc(var(--fs-div-h) / -2); background-repeat: no-repeat; background-position: center, 0 0; background-size: var(--fs-div-w) auto, 100% 100%;
+}
+/* Navy -> amarillo: solo divisor (el azul de marca no se difumina) */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before { background-image: url("assets/divisores/huella-dorada.png"); background-position: center; background-size: var(--fs-div-w) auto; }
+/* Amarillo -> azul claro */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before { background-image: url("assets/divisores/corazon.png"), linear-gradient(180deg, rgba(220,234,255,0) 0, #DCEAFF 50%); }
+/* Azul claro -> amarillo */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before { background-image: url("assets/divisores/tres-huellas.png"), linear-gradient(180deg, rgba(255,239,194,0) 0, #FFEFC2 50%); }
+/* Sedes: galerías */
+html.fondo-secciones body > section.sede-gallery-block::before { background-image: url("assets/divisores/corazon-huella.png"), linear-gradient(180deg, rgba(255,239,194,0) 0, #FFEFC2 50%); }
+html.fondo-secciones body > section.sede-gallery-block + section.sede-gallery-block::before { background-image: url("assets/divisores/tres-huellas.png"), linear-gradient(180deg, rgba(220,234,255,0) 0, #DCEAFF 50%); }
+
+/* Portada -> crema: difuminado y divisor al pie del hero */
+html.fondo-secciones body > header.hero::after, html.fondo-secciones body > header.sede-hero::after {
+  height: var(--fs-div-h); bottom: calc(var(--fs-div-h) / -2); z-index: -1;
+  background-image: url("assets/divisores/mascotas-corazon.png"), linear-gradient(180deg, rgba(251,249,244,0) 0, #FBF9F4 50%);
+  background-position: center, 0 0; background-size: var(--fs-div-w) auto, 100% 100%; background-repeat: no-repeat;
+}
+html.fondo-secciones body > header.sede-hero::after { background-image: url("assets/divisores/corazon.png"), linear-gradient(180deg, rgba(251,249,244,0) 0, #FBF9F4 50%); }
+
+/* Espacio para que el divisor no pise los títulos */
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3) { padding-top: 110px !important; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(5) { padding-top: 110px !important; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4) { padding-top: 110px; }
+html.fondo-secciones body > section.sede-gallery-block { padding-top: 110px !important; }
+@media (max-width: 760px) { html.fondo-secciones { --fs-div-h: 90px; --fs-div-w: 96%; } }
+
+/* La ola que ya traía "Nosotros" pasa a ser del color de la banda siguiente (sin franja crema) */
+html.fondo-secciones .about .wave-divider { display: none; }
+
+/* Ajustes finos: tamaño del divisor en galerías consecutivas y aire para que no pise textos */
+html.fondo-secciones body > section.sede-gallery-block + section.sede-gallery-block::before { background-position: center, 0 0; background-size: var(--fs-div-w) auto, 100% 100%; background-repeat: no-repeat; }
+html.fondo-secciones body > section.sede-gallery-block { padding-bottom: 100px !important; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(3) { padding-bottom: 100px !important; }
+html.fondo-secciones body:has(> header.hero) > section:nth-of-type(4) { padding-bottom: 100px !important; }
+
+/* ======================================================================
+ * Páginas de servicio y blog (misma lógica de bandas y divisores)
+ * ====================================================================== */
+/* Servicios: "Nuestras sedes" como banda azul claro */
+html.fondo-secciones body:not(:has(> header.hero)) > section#sedes { background: linear-gradient(180deg, var(--fs-blue), var(--fs-blue-2)); position: relative; isolation: isolate; padding-top: 110px; padding-bottom: 100px; }
+html.fondo-secciones body:not(:has(> header.hero)) > section#sedes::before {
+  content: ''; position: absolute; left: 0; width: 100%; pointer-events: none; z-index: -1;
+  height: var(--fs-div-h); top: calc(var(--fs-div-h) / -2);
+  background: url("assets/divisores/corazon-huella.png") center / var(--fs-div-w) auto no-repeat, linear-gradient(180deg, rgba(220,234,255,0) 0, #DCEAFF 50%);
+}
+/* Blog: "Sigue leyendo" como banda amarilla */
+html.fondo-secciones body > section.related { background: linear-gradient(180deg, var(--fs-yellow), var(--fs-yellow-2)); position: relative; isolation: isolate; padding-top: 110px; }
+html.fondo-secciones body > section.related::before {
+  content: ''; position: absolute; left: 0; width: 100%; pointer-events: none; z-index: -1;
+  height: var(--fs-div-h); top: calc(var(--fs-div-h) / -2);
+  background: url("assets/divisores/tres-huellas.png") center / var(--fs-div-w) auto no-repeat, linear-gradient(180deg, rgba(255,239,194,0) 0, #FFEFC2 50%);
+}
+html.fondo-secciones body > main + section.related, html.fondo-secciones body > main { position: relative; }
+html.fondo-secciones .callout, html.fondo-secciones .post-card { background-clip: padding-box; }
+
+/* Blog: la portada es más baja; se le da aire abajo para que el divisor no pise el texto ni los filtros */
+html.fondo-secciones body:has(> main) > header.sede-hero { padding-bottom: 100px; }
+html.fondo-secciones body:has(> main) > main { padding-top: 0; }
+html.fondo-secciones .article-hero-img { margin-top: 64px; }

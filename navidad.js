@@ -47,7 +47,7 @@
       }
     });
     /* bayas: racimos rojos y puntos dorados */
-    var clusters = [[-0.9, '#A8243A'], [0.5, '#A8243A'], [2.2, '#A8243A'], [-2.3, '#C9A24B'], [1.35, '#C9A24B'], [3.1, '#C9A24B']];
+    var clusters = [[-0.9, '#F3F7FB'], [0.5, '#E8445A'], [2.2, '#F3F7FB'], [-2.3, '#C9A24B'], [1.35, '#C9A24B'], [3.1, '#C9A24B']];
     clusters.forEach(function (c) {
       var cx = 200 + Math.cos(c[0]) * 168, cy = 200 + Math.sin(c[0]) * 168;
       [[0, 0], [9, 5], [-6, 9], [4, -9]].forEach(function (o) {

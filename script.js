@@ -179,3 +179,16 @@ lastY = e.clientY;
 
 document.addEventListener('pointermove', onPointerMove, { passive: true });
 })();
+
+/* ---------- Altura del menú (la portada se extiende detrás de la barra) ---------- */
+(function () {
+var nav = document.querySelector('nav.main');
+if (!nav) return;
+function setNavH() {
+document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+}
+setNavH();
+window.addEventListener('resize', setNavH, { passive: true });
+window.addEventListener('load', setNavH);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(setNavH);
+})();

@@ -1,0 +1,80 @@
+/* ======================================================================
+ * ANGUPETS — Pulido general (tipografía, botones, toque en móvil, contraste)
+ * Se carga después de style.css. Cada bloque explica por qué existe.
+ * ====================================================================== */
+
+/* Móvil: sin destello gris al tocar, sin zoom de texto en horizontal, sin retraso de toque */
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+a, button, [role="button"], summary, label { touch-action: manipulation; }
+button, .btn, .hamburger, .blog-filters button { user-select: none; -webkit-user-select: none; }
+body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+
+/* Tipografía: títulos con serif cálida, texto en sans; longitudes de línea cómodas */
+h1, h2, h3, h4, .display { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+h2 { letter-spacing: -0.01em; }
+h3 { letter-spacing: -0.005em; }
+.hero-head h1 { font-size: clamp(1.9rem, 4.4vw, 3.05rem); line-height: 1.12; font-weight: 600; max-width: 22ch; margin-inline: auto; }
+.section-head h2, .about h2, .cta-final h2 { line-height: 1.15; }
+.hero-side h3, .service-card h3, .sede-plate h3, .footer-col h5, .feature-item h3, .post-card h3 { font-family: var(--font-body); font-weight: 700; letter-spacing: 0; }
+.brand .brand-text strong { font-family: var(--font-display); font-weight: 650; letter-spacing: -0.01em; }
+
+/* Etiquetas de sección: contraste AA sobre crema (el dorado puro no llega a 4.5:1) */
+.section-kicker { color: #8A5A00; font-weight: 700; letter-spacing: 0.01em; text-transform: none; font-size: 15px; }
+.about .section-kicker, .cta-final .section-kicker { color: var(--gold); }
+
+/* Pie de página: sin mayúsculas forzadas, texto mínimo 14 px, enlaces cómodos de tocar */
+.footer-col h5 { text-transform: none; letter-spacing: 0; font-size: 15px; }
+.footer-col ul { padding: 0; margin: 0; list-style: none; }
+.footer-col ul a { display: inline-block; padding: 8px 0; min-height: 40px; font-size: 15px; }
+footer small, footer .copy, .footer-bottom { font-size: 14px; }
+
+/* Enlaces de texto: área de toque de 44 px sin cambiar el diseño */
+.sede-link { display: inline-flex; align-items: center; min-height: 44px; }
+.topbar .contacts a { display: inline-flex; align-items: center; min-height: 36px; }
+.hero-label, .post-meta, .article-meta { font-size: 14px; }
+.mobile-panel a { min-height: 56px; display: flex; align-items: center; }
+
+/* Flechas dibujadas con CSS en vez de caracteres (se ven igual en todos los teléfonos) */
+.arr { display: inline-block; width: 1em; height: 1em; vertical-align: -0.14em; margin-inline: 0.28em 0; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Cpolyline points='13 5 20 12 13 19'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Cpolyline points='13 5 20 12 13 19'/%3E%3C/svg%3E") center / contain no-repeat; }
+.arr--back { transform: scaleX(-1); margin-inline: 0 0.28em; }
+
+/* Íconos de la portada: SVG de línea en lugar de emojis (el emoji cambia según el teléfono) */
+.hero-side-icon svg, .cta-final .paw svg { width: 18px; height: 18px; stroke: var(--navy-deep); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cta-final .paw { display: flex; justify-content: center; }
+.cta-final .paw svg { width: 40px; height: 40px; stroke: var(--gold); }
+
+/* Botones: respuesta inmediata al presionar (100–160 ms, ease-out), sin transition: all */
+.btn { transition: transform 160ms var(--ease-out), background-color 160ms ease, box-shadow 200ms ease, border-color 160ms ease; }
+.btn:active { transform: scale(0.97); }
+.service-card, .sede-plate, .post-card { transition: transform 220ms var(--ease-out), box-shadow 220ms ease; }
+.service-card:active, .sede-plate:active, .post-card:active { transform: scale(0.985); }
+.service-row:active { background: rgba(244,182,62,0.14); }
+.blog-filters button:active { transform: scale(0.96); }
+.hamburger { transition: transform 160ms var(--ease-out); }
+.hamburger:active { transform: scale(0.92); }
+.hero-side { transition: transform 220ms var(--ease-out), box-shadow 220ms ease; }
+
+/* Foco visible para teclado (doble anillo, visible sobre azul y sobre crema) */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; box-shadow: 0 0 0 6px rgba(16,36,68,0.35); border-radius: 10px; }
+
+/* Revelado al hacer scroll: más corto y con curva fuerte */
+.reveal-title, .reveal-photo { transition-timing-function: var(--ease-out) !important; }
+
+/* Botón de WhatsApp: el pulso es decorativo; se repite 3 veces y descansa (no distrae siempre) */
+.float-wa { animation: waPulse 2.6s ease-in-out 3; transition: transform 160ms var(--ease-out); }
+.float-wa:active { transform: scale(0.94); }
+
+/* Menú móvil: aparece con un desvanecido corto */
+.mobile-panel.open { animation: panelIn 200ms var(--ease-out); }
+@keyframes panelIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+/* La portada se extiende detrás de la barra (sin franja crema alrededor del menú) */
+header.hero, header.sede-hero { margin-top: calc(-1 * var(--nav-h, 76px)); padding-top: calc(40px + var(--nav-h, 76px)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-panel.open { animation: none; }
+  .btn:active, .service-card:active, .sede-plate:active, .post-card:active { transform: none; }
+}

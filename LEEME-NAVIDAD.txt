@@ -1,0 +1,10 @@
+EDICIÓN NAVIDAD — ANGUPETS
+Se activa sola del 26-nov-2026 al 7-ene-2027 (hora Bogotá) y se apaga sola después.
+Vista previa: agrega ?navidad=1 a cualquier URL (?navidad=0 para apagarla).
+Para quitarla del todo: borrar navidad.js y navidad.css, y en cada HTML borrar el bloque NAVIDAD-START … NAVIDAD-END.
+
+PULIDO GENERAL (queda de forma permanente)
+- Tipografía autoalojada: Fraunces (títulos) y Figtree (texto) en assets/fonts. Ya no se carga nada de Google Fonts.
+- pulido.css: botones con respuesta al toque, hover solo en dispositivos con mouse, contraste de etiquetas, foco de teclado, tamaños de toque.
+- Íconos en SVG (sin emojis) y flechas dibujadas con CSS.
+- Logo, favicon y apple-touch-icon optimizados.

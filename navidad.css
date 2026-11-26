@@ -1,0 +1,176 @@
+/*
+ * ANGUPETS — Edición Navidad (temporal). Todo está escopado bajo html.navidad,
+ * que solo se agrega mientras la capa esté activa (ver navidad.js).
+ * Paleta: verde pino, ivory, latón y baya. Sin dibujos animados: solo detalles de línea.
+ * No modifica style.css ni fondo.css. Para quitarla: borrar este archivo + navidad.js.
+ */
+html.navidad { --nv-branch: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 240 64%22%3E%3Cpath d=%22M0 32Q60 16 120 32T240 32%22 stroke=%22%231D4A3A%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0.0 32.0L3.2 23.6%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0.0 32.0L6.9 37.8%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M12.0 29.1L16.4 19.1%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M12.0 29.1L20.1 36.6%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M24.0 26.9L28.1 18.8%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M24.0 26.9L30.3 33.3%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M36.0 25.3L41.5 15.7%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M36.0 25.3L43.3 33.5%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M48.0 24.3L52.9 16.8%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M48.0 24.3L53.6 31.4%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M60.0 24.0L66.4 15.1%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M60.0 24.0L66.4 33.0%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M72.0 24.3L77.7 17.3%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M72.0 24.3L76.8 31.9%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M84.0 25.3L91.4 17.1%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M84.0 25.3L89.4 34.9%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M96.0 26.9L102.4 20.5%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M96.0 26.9L100.0 35.0%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M108.0 29.1L116.2 21.7%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M108.0 29.1L112.3 39.2%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M120.0 32.0L126.9 26.2%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M120.0 32.0L123.2 40.4%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M132.0 34.9L140.1 27.4%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M132.0 34.9L136.4 44.9%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M144.0 37.1L150.3 30.7%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M144.0 37.1L148.1 45.2%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M156.0 38.7L163.3 30.5%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M156.0 38.7L161.5 48.3%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M168.0 39.7L173.6 32.6%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M168.0 39.7L172.9 47.2%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M180.0 40.0L186.4 31.0%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M180.0 40.0L186.4 48.9%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M192.0 39.7L196.8 32.1%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M192.0 39.7L197.7 46.7%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M204.0 38.7L209.4 29.1%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M204.0 38.7L211.4 46.9%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M216.0 37.1L220.0 29.0%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M216.0 37.1L222.4 43.5%22 stroke=%22%233E7F5E%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M228.0 34.9L232.3 24.8%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M228.0 34.9L236.2 42.3%22 stroke=%22%232F6B4F%22 stroke-width=%222.4%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2256.0%22 cy=%2229.0%22 r=%223.2%22 fill=%22%23A8243A%22/%3E%3Ccircle cx=%2255.0%22 cy=%2228.0%22 r=%221%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Ccircle cx=%2263.0%22 cy=%2231.0%22 r=%223.2%22 fill=%22%23A8243A%22/%3E%3Ccircle cx=%2262.0%22 cy=%2230.0%22 r=%221%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Ccircle cx=%2260.0%22 cy=%2236.0%22 r=%223.2%22 fill=%22%23A8243A%22/%3E%3Ccircle cx=%2259.0%22 cy=%2235.0%22 r=%221%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Ccircle cx=%22176.0%22 cy=%2245.0%22 r=%223.2%22 fill=%22%23C9A24B%22/%3E%3Ccircle cx=%22175.0%22 cy=%2244.0%22 r=%221%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Ccircle cx=%22183.0%22 cy=%2247.0%22 r=%223.2%22 fill=%22%23C9A24B%22/%3E%3Ccircle cx=%22182.0%22 cy=%2246.0%22 r=%221%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Ccircle cx=%22180.0%22 cy=%2252.0%22 r=%223.2%22 fill=%22%23C9A24B%22/%3E%3Ccircle cx=%22179.0%22 cy=%2251.0%22 r=%221%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Ccircle cx=%2224.0%22 cy=%2221.9%22 r=%222%22 fill=%22%23E2BC5C%22/%3E%3Ccircle cx=%22216.0%22 cy=%2232.1%22 r=%222%22 fill=%22%23E2BC5C%22/%3E%3C/svg%3E"); --nv-drift: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 90%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 54C140 30 300 30 460 50S800 76 980 50 1280 26 1440 48V90H0z%22 fill=%22%23E8EFEA%22/%3E%3Cpath d=%22M0 68C180 46 340 52 520 66S860 82 1020 62 1300 44 1440 62V90H0z%22 fill=%22%23FBF9F4%22/%3E%3C/svg%3E"); }
+html.navidad, html.navidad.fondo-secciones {
+  --nv-pine: #0F2E26;
+  --nv-pine-2: #15423A;
+  --nv-pine-3: #1D5A47;
+  --nv-berry: #8C1D2F;
+  --nv-berry-deep: #5E1424;
+  --nv-brass: #C9A24B;
+  --nv-brass-light: #E2BC5C;
+  --nv-ivory: #FBF3E4;
+  --nv-ink-berry: #7A1A2B;
+  --fs-yellow: #FBF3E4; --fs-yellow-2: #F6E8CE;
+  --fs-blue: #E6EEE6;  --fs-blue-2: #D0E0D4;
+}
+
+/* ---------- Cinta: mensaje útil + enlace a la guía de seguridad ---------- */
+html.navidad .nv-ribbon {
+  background: var(--nv-berry-deep); color: #FBEFE0; text-align: center; font-size: 14px; line-height: 1.4;
+  padding: 8px 16px; border-bottom: 1px solid rgba(201,162,75,.6);
+}
+html.navidad .nv-ribbon a { color: var(--nv-brass-light); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; margin-left: 6px; white-space: nowrap; }
+@media (hover: hover) and (pointer: fine) { html.navidad .nv-ribbon a:hover { color: #fff; } }
+
+/* ---------- Barra superior y navegación ---------- */
+html.navidad .topbar { background: #081C17; border-bottom: 0; }
+html.navidad .topbar .badge-live { color: var(--nv-brass-light); }
+html.navidad nav.main { background: var(--nv-pine); box-shadow: 0 0 0 1px rgba(201,162,75,.55), 0 8px 24px rgba(8,28,23,.35); }
+html.navidad nav.main.scrolled { box-shadow: 0 0 0 1px rgba(201,162,75,.55), 0 12px 30px rgba(8,28,23,.5); }
+html.navidad .nav-links a::after { background: var(--nv-brass-light); }
+html.navidad .brand .brand-text span { color: #E9DDBF; }
+html.navidad .mobile-panel { background: var(--nv-pine); }
+html.navidad .nav-cta .btn-outline { border-color: rgba(251,243,228,.4); color: #FBF3E4; }
+html.navidad .nav-cta .btn-outline::after { background-color: rgba(251,243,228,.15); }
+html.navidad .hamburger svg { stroke: #fff; }
+
+/* ---------- Portada: verde pino con rama dorada ---------- */
+html.navidad.fondo-secciones body > header.hero,
+html.navidad.fondo-secciones body > header.sede-hero {
+  background: linear-gradient(180deg, #0B241D 0%, var(--nv-pine) 45%, var(--nv-pine-2) 100%);
+}
+html.navidad .hero-label { background: rgba(201,162,75,.14); color: #F2E3B8; border: 1px solid rgba(201,162,75,.5); }
+html.navidad .hero-label .dot { background: var(--nv-brass-light); }
+html.navidad .hero-head h1, html.navidad .sede-hero h1, html.navidad .article-title { color: #FBF3E4; text-shadow: none; }
+html.navidad .hero-head h1 .brand-caps { color: var(--nv-brass-light); }
+html.navidad .hero-head .hero-sub, html.navidad .sede-hero .sede-tagline, html.navidad .article-meta { color: #D8E4DC; }
+html.navidad .sede-hero .back-link { color: #D8E4DC; }
+html.navidad .hero .btn-outline { color: #FBF3E4; border-color: rgba(251,243,228,.45); }
+html.navidad .hero .btn-outline::after { background-color: rgba(251,243,228,.18); }
+html.navidad .hero-side { border-color: var(--nv-pine); box-shadow: 5px 5px 0 rgba(0,0,0,.28); }
+html.navidad .hero-side::after { border-color: var(--nv-pine); }
+html.navidad .hero-side-icon { background: #F6E8CE; border-color: var(--nv-pine); }
+html.navidad .hero-side h3 { color: var(--nv-pine); }
+
+/* Nieve acumulada al pie de la portada (reemplaza el divisor ornamental) */
+html.navidad.fondo-secciones body > header.hero::after,
+html.navidad.fondo-secciones body > header.sede-hero::after {
+  height: 64px; bottom: -1px; z-index: 1; background: var(--nv-drift) center bottom / 100% 100% no-repeat;
+}
+
+/* ---------- Capa decorativa (no intercepta clics) ---------- */
+.nv-deco, .nv-snow { display: none; }
+html.navidad .nv-deco, html.navidad .nv-snow { display: block; position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+html.navidad .nv-snow { z-index: 1; }
+html.navidad .nv-deco > * { position: absolute; pointer-events: none; }
+html.navidad header.hero > .wrap, html.navidad header.sede-hero > .wrap { position: relative; z-index: 2; }
+
+html.navidad .nv-snow span {
+  position: absolute; top: -10px; border-radius: 50%; background: #fff; opacity: var(--o, .5);
+  animation: nvFall var(--dur, 20s) linear var(--del, 0s) infinite; will-change: transform;
+}
+@keyframes nvFall {
+  0%   { transform: translate3d(0, 0, 0); }
+  50%  { transform: translate3d(var(--dx, 20px), 55vh, 0); }
+  100% { transform: translate3d(calc(var(--dx, 20px) * -1), 115vh, 0); }
+}
+
+/* Rama de pino bajo el menú */
+html.navidad .nv-branch { left: 0; right: 0; top: calc(var(--nav-h, 76px) - 10px); height: 84px; background: var(--nv-branch) 0 0 / auto 84px repeat-x; opacity: .95; }
+html.navidad .nv-glow { width: 60%; aspect-ratio: 1; left: 20%; top: 8%; border-radius: 50%; filter: blur(60px); background: radial-gradient(circle, rgba(201,162,75,.22), rgba(201,162,75,0) 65%); }
+
+html.navidad .nv-spark { width: 14px; color: var(--nv-brass-light); opacity: .8; animation: nvTwinkle 4.5s ease-in-out infinite; }
+html.navidad .nv-spark svg { display: block; width: 100%; height: auto; }
+@keyframes nvTwinkle { 0%, 100% { transform: scale(.7); opacity: .35; } 50% { transform: scale(1.05); opacity: .95; } }
+
+/* Corona de pino detrás del perro */
+html.navidad .nv-wreath { position: absolute; z-index: 0; pointer-events: none; width: 118%; aspect-ratio: 1; left: 50%; top: -6%; transform: translateX(-50%); }
+html.navidad .nv-wreath svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 10px 18px rgba(0,0,0,.35)); }
+html.navidad .hero-dog-wrap { overflow: visible; }
+html.navidad .hero-dog-wrap::after { background: radial-gradient(ellipse at center, rgba(0,0,0,.5) 0%, rgba(0,0,0,0) 72%); }
+
+/* ---------- Secciones ---------- */
+html.navidad .section-kicker { color: var(--nv-ink-berry); }
+html.navidad .about .section-kicker { color: var(--nv-brass-light); }
+html.navidad .service-icon { background: var(--nv-pine-3); box-shadow: 0 0 0 2px #fff, 0 0 0 3px rgba(201,162,75,.8); }
+html.navidad .service-icon svg { stroke: var(--nv-brass-light); }
+html.navidad .service-arrow { color: var(--nv-pine-3); }
+html.navidad .sede-link { color: var(--nv-pine-3); }
+html.navidad .service-row:hover, html.navidad .service-row:active { background: rgba(15,46,38,.06); }
+
+html.navidad .service-card { background: linear-gradient(150deg, var(--nv-pine-3) 0%, var(--nv-pine) 100%); box-shadow: 0 10px 28px rgba(15,46,38,.22); }
+html.navidad .service-card::before { background: var(--nv-brass); opacity: .16; }
+html.navidad .service-card .sc-media::after { background: linear-gradient(90deg, rgba(15,46,38,0) 55%, var(--nv-pine) 100%); }
+html.navidad .service-card .sc-icon { background: #F6E8CE; }
+
+html.navidad .about { background: linear-gradient(160deg, var(--nv-berry-deep) 0%, var(--nv-berry) 100%); box-shadow: inset 0 3px 0 rgba(201,162,75,.7); position: relative; }
+html.navidad .about .pull, html.navidad .feature-item p { color: #F6DCD8; }
+html.navidad .feature-item .num { color: var(--nv-brass-light); }
+html.navidad .about > .wrap, html.navidad .cta-final > .wrap { position: relative; z-index: 2; }
+html.navidad .about, html.navidad .cta-final { overflow: hidden; }
+
+html.navidad .sede-plate .pin { background: #F6E8CE; }
+html.navidad .sede-plate .pin svg, html.navidad .sede-plate .meta-row svg, html.navidad .sede-quickinfo .qi svg { stroke: var(--nv-berry); }
+html.navidad .sede-plate .tag24 { background: var(--nv-pine); color: #F2E3B8; }
+html.navidad .sede-quickinfo .qi b { color: var(--nv-pine); }
+html.navidad .sede-signage { background: var(--nv-pine); box-shadow: inset 0 0 0 2px rgba(201,162,75,.4); }
+html.navidad .process-item .step-num { color: var(--nv-berry); border-color: var(--nv-berry); }
+html.navidad .process-line { background: repeating-linear-gradient(90deg, var(--nv-brass) 0 6px, transparent 6px 12px); }
+
+html.navidad .cta-final { position: relative; background: linear-gradient(180deg, var(--nv-pine-2) 0%, var(--nv-pine) 100%); box-shadow: inset 0 3px 0 rgba(201,162,75,.7); }
+html.navidad .cta-final p { color: #D8E4DC; }
+html.navidad .cta-final .paw svg { stroke: var(--nv-brass-light); }
+
+html.navidad footer { background: var(--nv-berry); }
+html.navidad .footer-inner { background: #081C17; }
+html.navidad .footer-col h5 { color: var(--nv-brass-light); }
+
+html.navidad .paw-print { color: var(--nv-brass); }
+html.navidad .paw-print:not(.paw-print--fade) { opacity: .6; }
+html.navidad .btn-gold { background: var(--nv-brass-light); color: #1a1405; }
+@media (hover: hover) and (pointer: fine) { html.navidad .btn-gold:hover { background: #D4AC48; box-shadow: 0 8px 18px rgba(201,162,75,.4); } }
+
+/* ---------- Divisores: rama de pino (reemplazan los ornamentos azul/dorado) ---------- */
+html.navidad.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before,
+html.navidad.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before,
+html.navidad.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before,
+html.navidad.fondo-secciones body > section.sede-gallery-block::before,
+html.navidad.fondo-secciones body:not(:has(> header.hero)) > section#sedes::before,
+html.navidad.fondo-secciones body > section.related::before {
+  background-repeat: repeat-x, no-repeat; background-position: 0 center, 0 0; background-size: auto 84px, 100% 100%;
+}
+html.navidad.fondo-secciones body:has(> header.hero) > section:nth-of-type(3)::before { background-image: var(--nv-branch); background-size: auto 84px; }
+html.navidad.fondo-secciones body:has(> header.hero) > section:nth-of-type(4)::before { background-image: var(--nv-branch), linear-gradient(180deg, rgba(230,238,230,0) 0, #E6EEE6 50%); }
+html.navidad.fondo-secciones body:has(> header.hero) > section:nth-of-type(5)::before { background-image: var(--nv-branch), linear-gradient(180deg, rgba(251,243,228,0) 0, #FBF3E4 50%); }
+html.navidad.fondo-secciones body > section.sede-gallery-block::before { background-image: var(--nv-branch), linear-gradient(180deg, rgba(251,243,228,0) 0, #FBF3E4 50%); }
+html.navidad.fondo-secciones body > section.sede-gallery-block + section.sede-gallery-block::before { background-image: var(--nv-branch), linear-gradient(180deg, rgba(230,238,230,0) 0, #E6EEE6 50%); background-size: auto 84px, 100% 100%; }
+html.navidad.fondo-secciones body:not(:has(> header.hero)) > section#sedes::before { background-image: var(--nv-branch), linear-gradient(180deg, rgba(230,238,230,0) 0, #E6EEE6 50%); }
+html.navidad.fondo-secciones body > section.related::before { background-image: var(--nv-branch), linear-gradient(180deg, rgba(251,243,228,0) 0, #FBF3E4 50%); }
+
+/* Blog y servicios */
+
+/* ---------- Móvil ---------- */
+@media (max-width: 700px) {
+  html.navidad .nv-ribbon { font-size: 13px; text-align: left; }
+  html.navidad .nv-ribbon a { display: block; margin: 2px 0 0; white-space: normal; }
+  html.navidad .nv-wreath { width: 112%; }
+  html.navidad .nv-branch { height: 44px; background-size: auto 44px; }
+  html.navidad.fondo-secciones body > header.hero::after, html.navidad.fondo-secciones body > header.sede-hero::after { height: 40px; }
+  html.navidad .nv-snow span:nth-child(n+9) { display: none; }
+}
+
+/* Movimiento reducido: todo queda estático */
+@media (prefers-reduced-motion: reduce) {
+  html.navidad .nv-snow { display: none; }
+  html.navidad .nv-spark { animation: none !important; }
+}
+
+/* La rama no debe cruzar el texto de las portadas interiores */
+html.navidad header.sede-hero { padding-top: calc(64px + var(--nav-h, 76px)); }
+html.navidad header.sede-hero .nv-branch { height: 64px; background-size: auto 64px; }
+html.navidad header.hero { padding-top: calc(52px + var(--nav-h, 76px)); }
